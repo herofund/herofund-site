@@ -110,6 +110,20 @@ nav a:hover{color:var(--ink)}
 .worry div{padding:22px 22px 22px 52px;position:relative;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:16px;font-weight:500}
 .worry div::before{content:"";position:absolute;left:22px;top:31px;width:14px;height:8px;border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg)}
 .worry-note{margin-top:30px;font-size:19px;font-weight:700}
+/* shindan banner */
+.diag{background:var(--pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.diag .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 48px;align-items:center}
+.diag .k{font-size:15px;font-weight:500;color:var(--gold);letter-spacing:.12em}
+.diag h2{margin-top:6px}
+.diag h2::before{display:none}
+.diag p{color:var(--sub);margin-top:10px}
+.diag .acts{display:grid;gap:12px;justify-items:start}
+.diag .btn{background:var(--navy);color:#fff;border-color:var(--navy)}
+.diag .btn:hover{background:transparent;color:var(--ink)}
+.diag .s{font-size:15px}
+@media(max-width:760px){.diag .wrap{grid-template-columns:minmax(0,1fr)}}
+.card .price{font-size:15px;font-weight:700}
+.card .price b{font-family:Montserrat,sans-serif;font-weight:500;font-size:22px;color:var(--gold);margin:0 2px}
 /* numbers */
 .nums{background:var(--navy);color:#fff}
 .nums .lead{color:#e3e8f1}
@@ -221,6 +235,7 @@ footer a{text-decoration:none}
       <a href="#reason">選ばれる理由</a>
       <a href="#flow">ご相談の流れ</a>
       <a href="#company">会社概要</a>
+      <a href="/shindan/">無料インバウンド診断</a>
     </nav>
     <a class="cta-s" href="#contact">無料相談</a>
   </div>
@@ -297,6 +312,20 @@ footer a{text-decoration:none}
   </div>
 </section>
 
+<section class="band diag" id="shindan">
+  <div class="wrap">
+    <div>
+      <span class="k">宿泊施設・飲食店・観光施設向け</span>
+      <h2>無料インバウンド診断</h2>
+      <p>10の質問に答えるだけで、外国人のお客様から見たお店の見つけやすさを100点満点で診断します。約2分、登録は不要です。お店の名前を送っていただければ、Googleマップや予約サイトをHeroFundが調べる詳細診断も無料で受けられます。</p>
+    </div>
+    <div class="acts">
+      <a class="btn" href="/shindan/">診断を始める</a>
+      <a class="s" href="/shindan/sample/">詳細診断の結果サンプルを見る →</a>
+    </div>
+  </div>
+</section>
+
 <section class="band nums" id="record">
   <div class="wrap">
     <h2>自社で外国人を受け入れてきた実績があります</h2>
@@ -329,6 +358,8 @@ footer a{text-decoration:none}
           <li>外国人旅行者向け体験ツアーの企画・造成・販売</li>
           <li>海外向けネット販売（越境EC）の英語対応</li>
         </ul>
+        <p class="price">月額<b>3万円</b>から（税別）</p>
+        <a class="more" href="/shindan/">まずは無料インバウンド診断を受ける →</a>
       </article>
 
       <article class="card">

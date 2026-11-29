@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>無料インバウンド診断｜HeroFund株式会社</title>
+<meta name="description" content="10の質問に答えるだけで、外国人のお客様から見たお店の「見つけやすさ」を100点満点で診断します。宿泊施設・飲食店・観光施設向け。お店の名前を送っていただければ、Googleマップや予約サイトをHeroFundが調べる詳細診断（無料）も受けられます。">
+<link rel="canonical" href="https://www.herofund.app/shindan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HeroFund株式会社">
+<meta property="og:title" content="無料インバウンド診断｜HeroFund株式会社">
+<meta property="og:description" content="10の質問で、外国人のお客様から見たお店の見つけやすさを100点満点で診断します。宿泊施設・飲食店・観光施設向け。">
+<meta property="og:url" content="https://www.herofund.app/shindan/">
+<meta property="og:image" content="https://www.herofund.app/ogp.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9PTW5364TJ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-9PTW5364TJ');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:#14223f;--gold:#c8a96a;
+--bg:light-dark(#ffffff,#0d1629);--ink:light-dark(#14223f,#e9edf5);--sub:light-dark(#3f4b63,#bcc6d8);
+--pale:light-dark(#f3f5f9,#121e36);--line:light-dark(#d9dee8,#26365a);--card:light-dark(#ffffff,#111c33);--accent:light-dark(#14223f,#c8a96a);
+--ok:light-dark(#1f6b4a,#7fd3a8);--ng:light-dark(#a33a2a,#ffb4a8)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.9 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip;letter-spacing:.02em}
+b,strong{font-weight:700}
+h1,h2,h3{font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif;line-height:1.45;text-wrap:balance;margin:0;font-weight:700}
+h2{font-size:clamp(24px,3vw,34px)}
+h2::before{content:"";display:block;width:36px;height:1px;background:var(--gold);margin-bottom:18px}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:880px;margin:0 auto}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.lead{color:var(--sub);margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 32px;background:var(--navy);color:#fff;font:700 16px "Noto Sans JP",sans-serif;text-decoration:none;border:1px solid var(--navy);letter-spacing:.08em;cursor:pointer;transition:background .2s,color .2s}
+.btn::after{content:"";width:18px;height:1px;background:currentColor}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.light{background:#fff;color:var(--navy);border-color:#fff}
+.btn.light:hover{background:transparent;color:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.btn:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.mark{fill:currentColor}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink)}
+.logo svg{height:30px;width:auto}
+.logo span{font-family:Montserrat,sans-serif;font-weight:500;font-size:16px;letter-spacing:.42em}
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px);max-width:1280px;margin:0 auto}
+.hd .back{margin-left:auto;font-size:15px;color:var(--sub);text-decoration:none}
+.hd .back:hover{color:var(--ink)}
+@media(max-width:420px){.logo span{display:none}}
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:clamp(44px,6vw,80px) max(5vw,16px)}
+.hero .tag{display:inline-flex;align-items:center;gap:12px;font-size:15px;font-weight:500;color:var(--gold);margin-bottom:18px;letter-spacing:.12em}
+.hero .tag::before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(26px,3.6vw,42px);font-weight:900;word-break:keep-all}
+.hero p{margin-top:20px;color:#e3e8f1;max-width:36em}
+.hero ul{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:10px 24px;font-size:15px;color:#e3e8f1}
+.hero li{display:flex;align-items:center;gap:8px}
+.hero li::before{content:"";width:12px;height:7px;border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg) translateY(-3px)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+/* quiz */
+.ind{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.opt{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:16px}
+.opt:has(input:checked){border-color:var(--navy);background:color-mix(in srgb,var(--navy) 8%,var(--card));font-weight:700}
+:root .opt:has(input:checked){outline:1px solid var(--accent)}
+.opt input{width:18px;height:18px;accent-color:var(--navy);margin:0}
+ol.qs{list-style:none;margin:28px 0 0;padding:0;counter-reset:q;display:grid;gap:0;border-top:1px solid var(--line)}
+ol.qs li{counter-increment:q;padding:22px 0;border-bottom:1px solid var(--line);display:grid;gap:12px}
+ol.qs li .qt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;font-weight:500}
+ol.qs li .qt::before{content:"Q" counter(q);font-family:Montserrat,sans-serif;font-weight:500;color:var(--gold);letter-spacing:.06em;padding-top:1px}
+ol.qs .ans{display:flex;flex-wrap:wrap;gap:8px;padding-left:44px}
+ol.qs .opt{min-height:42px;padding:0 14px;font-size:15px}
+@media(max-width:520px){ol.qs .ans{padding-left:0}}
+.progress{position:sticky;top:61px;z-index:5;background:var(--bg);padding:12px 0;margin-top:20px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;font-size:14px;color:var(--sub)}
+.bar{flex:1;height:4px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .25s}
+.qmsg{margin-top:18px;min-height:1.6em;color:var(--ng);font-size:15px}
+.go{margin-top:12px}
+/* result */
+#result[hidden]{display:none}
+.res{background:var(--pale)}
+.score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-top:28px;background:var(--card);padding:clamp(24px,4vw,40px);border-top:2px solid var(--navy)}
+.score .pt{font-family:Montserrat,sans-serif;font-weight:500;font-size:clamp(64px,10vw,96px);line-height:1;color:var(--accent);white-space:nowrap}
+.score .pt small{font-size:.28em;color:var(--sub);margin-left:6px}
+.score h3{margin-bottom:8px}
+.score p{color:var(--sub);font-size:16px}
+@media(max-width:560px){.score{grid-template-columns:minmax(0,1fr)}}
+.fix{margin-top:28px;display:grid;gap:14px}
+.fix .it{background:var(--card);padding:22px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px}
+.fix .it b.n{font-family:Montserrat,sans-serif;font-weight:500;color:var(--gold);font-size:22px;line-height:1.3}
+.fix .it h3{font-size:18px}
+.fix .it p{color:var(--sub);font-size:16px;margin-top:6px}
+.fix .none{background:var(--card);padding:22px 24px;color:var(--sub)}
+.detail{margin-top:20px;font-size:15px;color:var(--sub)}
+.detail summary{cursor:pointer;color:var(--ink);font-weight:500}
+.detail ul{margin:10px 0 0;padding-left:1.2em}
+.detail .y{color:var(--ok)}.detail .n{color:var(--ng)}
+.next{margin-top:32px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.next a.txt{font-size:15px}
+/* request */
+.req{background:var(--navy);color:#fff}
+.req h2::before{background:var(--gold)}
+.req .lead{color:#e3e8f1}
+.req .pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.18);margin-top:28px;border:1px solid rgba(255,255,255,.18)}
+.req .pts div{background:var(--navy);padding:20px;font-size:15px;color:#e3e8f1}
+.req .pts b{display:block;font-family:"Zen Kaku Gothic New";font-size:17px;color:#fff;margin-bottom:4px}
+@media(max-width:700px){.req .pts{grid-template-columns:minmax(0,1fr)}}
+.req .sample{margin-top:18px;font-size:15px}
+.form{margin-top:32px;display:grid;gap:18px}
+.form label{display:grid;gap:6px;font-size:15px;font-weight:500}
+.form em{font-style:normal;font-size:12px;color:var(--navy);background:var(--gold);padding:1px 8px;margin-left:6px;vertical-align:1px}
+.form input:not([type=checkbox]):not([type=radio]),.form textarea,.form select{width:100%;font:400 16px/1.6 "Noto Sans JP",sans-serif;padding:12px 14px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff;border-radius:0}
+.form select option{color:#14223f}
+.form textarea::placeholder,.form input::placeholder{color:#9aa7c0}
+.form input:focus,.form textarea:focus,.form select:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:600px){.row2{grid-template-columns:minmax(0,1fr)}}
+.form .btn{justify-self:center;margin-top:6px}
+.form .note{font-size:13px;color:#c3cbdb;text-align:center}
+.hp{display:none}
+.fmsg{margin:0;text-align:center;min-height:1.5em}
+.fmsg.err{color:#ffb4a8}
+.price{background:var(--pale)}
+.price .box{margin-top:24px;background:var(--card);padding:clamp(22px,3vw,34px);display:grid;gap:10px;border-top:2px solid var(--navy)}
+.price .yen{font-family:"Zen Kaku Gothic New";font-size:22px;font-weight:700}
+.price .yen b{font-family:Montserrat,sans-serif;font-weight:500;font-size:40px;color:var(--accent);margin:0 4px}
+.price p{color:var(--sub);font-size:16px}
+footer{background:var(--navy);color:#c3cbdb;padding:32px max(5vw,16px);font-size:14px;border-top:1px solid rgba(255,255,255,.12)}
+footer .wrap{max-width:1160px;display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
+footer .logo{color:#fff}
+footer .logo svg{height:24px}
+footer .logo span{font-size:13px}
+footer a{text-decoration:none}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hmark" viewBox="0 0 278 436">
+    <polygon points="0,0 15,15 15,436 0,436"/>
+    <polygon points="30,15 47,32 47,436 30,436"/>
+    <rect x="70" y="159" width="137" height="14"/>
+    <polygon points="231,32 248,15 248,436 231,436"/>
+    <polygon points="263,15 278,0 278,436 263,436"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="hd">
+    <a class="logo" href="/" aria-label="HeroFund株式会社 トップへ">
+      <svg viewBox="0 0 278 436" class="mark" aria-hidden="true"><use href="#hmark"/></svg>
+      <span>HEROFUND</span>
+    </a>
+    <a class="back" href="/">会社サイトのトップへ</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">宿泊施設・飲食店・観光施設向け</span>
+    <h1>外国人のお客様に、<br>お店は見つけてもらえていますか。</h1>
+    <p>10の質問に「はい」「いいえ」で答えるだけで、外国人のお客様から見たお店の見つけやすさを100点満点で診断します。結果と一緒に、先に直したほうがよい点を3つお伝えします。</p>
+    <ul>
+      <li>約2分で終わります</li>
+      <li>登録は不要です</li>
+      <li>回答はこの画面の中だけで計算します</li>
+    </ul>
+    <div class="cta">
+      <a class="btn light" href="#quiz">診断を始める</a>
+      <a class="btn ghost" href="/shindan/sample/">詳細診断の結果サンプルを見る</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quiz">
+  <div class="wrap">
+    <h2>自己診断</h2>
+    <p class="lead">まず業種を選んでください。質問の一部が業種に合わせて変わります。分からない質問は「わからない」を選んでください。</p>
+
+    <form id="qform" novalidate>
+      <div class="ind" role="radiogroup" aria-label="業種">
+        <label class="opt"><input type="radio" name="ind" value="lodging" checked>宿泊施設（旅館・ホテル・民泊）</label>
+        <label class="opt"><input type="radio" name="ind" value="food">飲食店・カフェ</label>
+        <label class="opt"><input type="radio" name="ind" value="spot">観光施設・体験・土産物店</label>
+      </div>
+
+      <div class="progress" aria-hidden="true"><span id="pc">0 / 10</span><div class="bar"><i id="pb"></i></div></div>
+
+      <ol class="qs" id="qs"></ol>
+
+      <p class="qmsg" id="qmsg" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn go">結果を見る</button>
+    </form>
+  </div>
+</section>
+
+<section class="band res" id="result" hidden>
+  <div class="wrap">
+    <h2>診断結果</h2>
+    <div class="score">
+      <div class="pt" id="pt">0<small>点</small></div>
+      <div><h3 id="rh"></h3><p id="rp"></p></div>
+    </div>
+    <h3 style="margin-top:40px">先に直したほうがよい3つのこと</h3>
+    <div class="fix" id="fix"></div>
+    <details class="detail">
+      <summary>10問の回答をすべて見る</summary>
+      <ul id="all"></ul>
+    </details>
+    <div class="next">
+      <a class="btn" href="#request">詳細診断を申し込む（無料）</a>
+      <a class="txt" href="#quiz" id="redo">答え直す</a>
+    </div>
+  </div>
+</section>
+
+<section class="band req" id="request">
+  <div class="wrap">
+    <h2>詳細診断（無料）</h2>
+    <p class="lead">お店の名前を送っていただければ、HeroFundのスタッフがGoogleマップ、TripAdvisor、予約サイトを実際に調べ、A4で1枚の結果シートにまとめてメールでお送りします。</p>
+    <div class="pts">
+      <div><b>実際の数字で見ます</b>Googleの評価と口コミ数、外国語の口コミの数、返信している割合、写真の枚数などを数えます。</div>
+      <div><b>直す順番が分かります</b>すぐにできることを、やる順に3つお伝えします。合いそうなプランもご案内します。</div>
+      <div><b>5営業日以内にお届け</b>結果シートはメールでお送りします。ご希望があれば30分の説明（オンライン・訪問）もします。</div>
+    </div>
+    <p class="sample"><a href="/shindan/sample/">結果シートのサンプルを見る →</a>（お店の名前と数値は架空のものです）</p>
+
+    <form id="rform" class="form" novalidate>
+      <input type="hidden" name="access_key" value="36d16efe-52ea-4bcd-b981-984d88fc83c8">
+      <input type="hidden" name="subject" value="【HeroFundサイト】詳細インバウンド診断のお申し込み">
+      <input type="hidden" name="from_name" value="HeroFund ウェブサイト（インバウンド診断）">
+      <input type="hidden" name="自己診断の結果" id="selfres" value="未実施">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <div class="row2">
+        <label><span>お店・施設の名前 <em>必須</em></span><input name="お店・施設の名前" required autocomplete="organization"></label>
+        <label><span>業種 <em>必須</em></span>
+          <select name="業種" id="rind" required>
+            <option value="宿泊施設">宿泊施設（旅館・ホテル・民泊）</option>
+            <option value="飲食店・カフェ">飲食店・カフェ</option>
+            <option value="観光施設・体験・土産物店">観光施設・体験・土産物店</option>
+            <option value="その他">その他</option>
+          </select>
+        </label>
+      </div>
+      <div class="row2">
+        <label><span>市町村 <em>必須</em></span><input name="市町村" required placeholder="例：岩手県平泉町"></label>
+        <label><span>GoogleマップまたはウェブサイトのURL</span><input type="url" name="URL" placeholder="https://"></label>
+      </div>
+      <div class="row2">
+        <label><span>ご担当者のお名前 <em>必須</em></span><input name="お名前" required autocomplete="name"></label>
+        <label><span>メールアドレス <em>必須</em></span><input type="email" name="email" required autocomplete="email"></label>
+      </div>
+      <label><span>電話番号</span><input type="tel" name="電話番号" autocomplete="tel"></label>
+      <label><span>困っていること・知りたいこと</span><textarea name="困っていること" rows="4" placeholder="例：外国人のお客様は来ているが、英語の口コミに返信できていない。"></textarea></label>
+      <button type="submit" class="btn light">詳細診断を申し込む</button>
+      <p class="note">いただいた情報は、診断とご連絡のためだけに使います。</p>
+      <p id="rmsg" class="fmsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band price" id="price">
+  <div class="wrap">
+    <h2>診断のあとに、運用もお任せいただけます</h2>
+    <div class="box">
+      <p class="yen">月額<b>3万円</b>から（税別）</p>
+      <p>Googleビジネスプロフィール・TripAdvisorの英語情報の整備、英語の口コミへの返信、Booking.comやAirbnbなど予約サイトの運用、外国人のお客様とのメッセージ対応を、HeroFundのスタッフが代わりに行います。お店の業種と、いまの外国人のお客様への対応に合わせて内容をご提案します。</p>
+      <p>無理な営業はしません。診断の結果だけを受け取っていただいても大丈夫です。</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="トップへ"><svg viewBox="0 0 278 436" class="mark" aria-hidden="true"><use href="#hmark"/></svg><span>HEROFUND</span></a>
+    <span><a href="/">会社サイト</a>　<a href="/#contact">お問い合わせ</a></span>
+    <span>© 2026 HeroFund Inc.</span>
+  </div>
+</footer>
+
+<script>
+{
+const ev=(n,p)=>{try{gtag('event',n,p||{})}catch(e){}};
+// 質問：t=質問文, f=「いいえ・わからない」のときの改善点（見出しと説明）, p=優先度（小さいほど先）
+const Q7={
+  lodging:{t:'Booking.com、Expedia、Airbnbのどれかに掲載していますか',h:'海外の予約サイトに載せる',d:'外国人のお客様の多くは、Booking.comなど海外の予約サイトから宿を探して予約します。載っていないと候補にも入りません。'},
+  food:{t:'英語のメニュー（写真付きだとなお良い）がありますか',h:'英語のメニューを用意する',d:'注文のところで迷うと、入りにくい店だと感じて次の来店につながりません。写真と英語の名前があるだけで頼みやすくなります。'},
+  spot:{t:'料金・所要時間・体験内容を英語で案内していますか',h:'料金と内容を英語で案内する',d:'何ができて、いくらで、何分かかるかが分からないと、外国人のお客様は申し込みをあきらめます。'}
+};
+const QS=[
+  {t:'Googleマップでお店を検索すると、営業時間・電話番号・住所が正しく出ますか',h:'Googleマップの基本情報を直す',d:'外国人のお客様の多くはGoogleマップでお店を探します。営業時間が違うだけで、来店をあきらめてしまいます。',p:1},
+  {t:'Googleビジネスプロフィールの管理者として、お店の方がログインできますか',h:'Googleビジネスプロフィールの管理者になる',d:'管理者がいないと、口コミへの返信も、写真や情報の修正もできません。まずここが出発点です。',p:1},
+  {t:'Googleビジネスプロフィールに、英語の説明文を入れていますか',h:'Googleに英語の説明文を入れる',d:'英語の説明があると、何のお店か、どこが良いのかが外国人のお客様にすぐ伝わります。',p:2},
+  {t:'Googleに写真を20枚以上（外観・店内・料理や部屋など）載せていますか',h:'写真を20枚以上にする',d:'言葉が分からない人は写真を見て決めます。外観、入口、店内、料理や部屋の写真がそろうと安心して来てもらえます。',p:2},
+  {t:'英語など外国語の口コミに、毎回返信していますか',h:'外国語の口コミに返信する',d:'返信があるお店は、次に来る外国人のお客様から「外国人を歓迎している」と受け取られます。',p:1},
+  {t:'TripAdvisorにお店が載っていて、情報を確認・更新していますか',h:'TripAdvisorの情報を整える',d:'欧米の旅行者は、TripAdvisorの順位や口コミで行き先を比べます。情報が古いままだと選ばれにくくなります。',p:2},
+  {q7:true,p:1},
+  {t:'英語のウェブサイト、または英語のページがありますか',h:'英語のページを1枚つくる',d:'Googleや予約サイトだけでは伝えきれない、お店のこだわりや行き方を伝えられます。',p:3},
+  {t:'外国語のメッセージや予約の問い合わせに、その日のうちに返信できますか',h:'外国語の問い合わせに当日中に返す',d:'返信が遅いと、外国人のお客様はすぐ別のお店を予約します。',p:1},
+  {t:'クレジットカードや電子決済が使えますか',h:'カード・電子決済を使えるようにする',d:'現金をあまり持たない外国人のお客様は多く、支払い方法でお店を選ぶこともあります。',p:3}
+];
+const qs=document.getElementById('qs'),qf=document.getElementById('qform');
+let started=false;
+function ind(){return qf.querySelector('input[name=ind]:checked').value}
+function q(i){const x=QS[i];return x.q7?Object.assign({p:x.p},Q7[ind()]):x}
+function render(){
+  const keep={};qf.querySelectorAll('ol.qs input:checked').forEach(r=>keep[r.name]=r.value);
+  qs.innerHTML=QS.map((_,i)=>{const x=q(i);return `<li><div class="qt" id="qt${i}">${x.t}</div><div class="ans" role="radiogroup" aria-labelledby="qt${i}">`+
+    [['y','はい'],['n','いいえ'],['u','わからない']].map(([v,l])=>`<label class="opt"><input type="radio" name="a${i}" value="${v}"${keep['a'+i]===v?' checked':''}>${l}</label>`).join('')+`</div></li>`}).join('');
+  prog();
+}
+function prog(){const n=qf.querySelectorAll('ol.qs input:checked').length;document.getElementById('pc').textContent=n+' / 10';document.getElementById('pb').style.width=n*10+'%'}
+qf.addEventListener('change',e=>{
+  if(e.target.name==='ind'){render();return}
+  if(!started){started=true;ev('shindan_start',{industry:ind()})}
+  prog();
+});
+render();
+const BANDS=[
+  [80,'外国人のお客様を迎える準備はできています','基本はそろっています。口コミの数や予約数をさらに増やす方法は、詳細診断でお伝えします。'],
+  [50,'基本はできています。あと少しで大きく変わります','下の3つを直すと、外国人のお客様に見つけてもらいやすくなります。'],
+  [0,'外国人のお客様から見つけにくい状態です','まず下の3つから始めるのがおすすめです。どれも数時間から数日でできることです。']
+];
+const INDN={lodging:'宿泊施設',food:'飲食店・カフェ',spot:'観光施設・体験・土産物店'};
+qf.addEventListener('submit',e=>{
+  e.preventDefault();
+  const ans=QS.map((_,i)=>{const r=qf.querySelector(`input[name=a${i}]:checked`);return r?r.value:null});
+  const miss=ans.map((a,i)=>a?null:i+1).filter(Boolean);
+  const m=document.getElementById('qmsg');
+  if(miss.length){m.textContent='まだ答えていない質問があります（Q'+miss.join('、Q')+'）。';document.getElementById('qt'+(miss[0]-1)).scrollIntoView({block:'center'});return}
+  m.textContent='';
+  const score=ans.filter(a=>a==='y').length*10;
+  const b=BANDS.find(x=>score>=x[0]);
+  document.getElementById('pt').innerHTML=score+'<small>点</small>';
+  document.getElementById('rh').textContent=b[1];
+  document.getElementById('rp').textContent=b[2];
+  const todo=ans.map((a,i)=>a==='y'?null:Object.assign({i},q(i))).filter(Boolean).sort((x,y)=>x.p-y.p||x.i-y.i).slice(0,3);
+  document.getElementById('fix').innerHTML=todo.length?todo.map((x,k)=>`<div class="it"><b class="n">${k+1}</b><div><h3>${x.h}</h3><p>${x.d}</p></div></div>`).join(''):'<div class="none">10問すべて「はい」でした。次は、口コミの数や予約数を増やす段階です。詳細診断で、近くの同じ業種のお店と比べた結果をお伝えします。</div>';
+  const L={y:'はい',n:'いいえ',u:'わからない'};
+  document.getElementById('all').innerHTML=ans.map((a,i)=>`<li>Q${i+1} ${q(i).t}：<span class="${a==='y'?'y':'n'}">${L[a]}</span></li>`).join('');
+  document.getElementById('selfres').value=`${score}点（業種：${INDN[ind()]}）／`+ans.map((a,i)=>`Q${i+1}:${L[a]}`).join(' ');
+  const sel=document.getElementById('rind');sel.value=INDN[ind()]==='飲食店・カフェ'?'飲食店・カフェ':INDN[ind()]==='宿泊施設'?'宿泊施設':'観光施設・体験・土産物店';
+  const r=document.getElementById('result');r.hidden=false;r.scrollIntoView({behavior:'smooth'});
+  ev('shindan_result',{industry:ind(),score});
+});
+document.getElementById('redo').addEventListener('click',()=>{document.getElementById('result').hidden=true});
+
+const f=document.getElementById('rform'),rm=document.getElementById('rmsg'),btn=f.querySelector('button');
+f.addEventListener('submit',async e=>{
+  e.preventDefault();rm.className='fmsg';
+  if(!f.checkValidity()){rm.className='fmsg err';rm.textContent='お店・施設の名前、市町村、お名前、メールアドレスを入力してください。';f.reportValidity();return}
+  btn.disabled=true;rm.textContent='送信しています…';
+  try{
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
+    const j=await res.json();
+    if(j.success){f.reset();rm.textContent='お申し込みを受け付けました。5営業日以内に、結果シートをメールでお送りします。';ev('shindan_request',{industry:ind()})}
+    else throw 0;
+  }catch(err){rm.className='fmsg err';rm.textContent='送信できませんでした。お手数ですが info@herofund.app までメールでご連絡ください。'}
+  btn.disabled=false;
+});
+}
+</script>
+</body>
+</html>

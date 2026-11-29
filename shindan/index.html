@@ -365,7 +365,7 @@ f.addEventListener('submit',async e=>{
   if(!f.checkValidity()){rm.className='fmsg err';rm.textContent='お店・施設の名前、市町村、お名前、メールアドレスを入力してください。';f.reportValidity();return}
   btn.disabled=true;rm.textContent='送信しています…';
   try{
-    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json; charset=utf-8',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
     const j=await res.json();
     if(j.success){f.reset();rm.textContent='お申し込みを受け付けました。5営業日以内に、結果シートをメールでお送りします。';ev('shindan_request',{industry:ind()})}
     else throw 0;

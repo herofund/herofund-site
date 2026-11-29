@@ -523,7 +523,7 @@ f.addEventListener('submit',async e=>{
   const areas=fd.getAll('相談分野');fd.delete('相談分野');fd.append('相談分野',areas.join('、')||'未選択');
   b.disabled=true;m.textContent='送信しています…';
   try{
-    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:fd});
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json; charset=utf-8',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(fd))});
     const j=await res.json();
     if(j.success){f.reset();m.textContent='送信しました。内容を確認のうえ、メールでご連絡します。'}
     else throw 0;

@@ -110,20 +110,6 @@ nav a:hover{color:var(--ink)}
 .worry div{padding:22px 22px 22px 52px;position:relative;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:16px;font-weight:500}
 .worry div::before{content:"";position:absolute;left:22px;top:31px;width:14px;height:8px;border-left:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold);transform:rotate(-45deg)}
 .worry-note{margin-top:30px;font-size:19px;font-weight:700}
-/* shindan banner */
-.diag{background:var(--pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.diag .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 48px;align-items:center}
-.diag .k{font-size:15px;font-weight:500;color:var(--gold);letter-spacing:.12em}
-.diag h2{margin-top:6px}
-.diag h2::before{display:none}
-.diag p{color:var(--sub);margin-top:10px}
-.diag .acts{display:grid;gap:12px;justify-items:start}
-.diag .btn{background:var(--navy);color:#fff;border-color:var(--navy)}
-.diag .btn:hover{background:transparent;color:var(--ink)}
-.diag .s{font-size:15px}
-@media(max-width:760px){.diag .wrap{grid-template-columns:minmax(0,1fr)}}
-.card .price{font-size:15px;font-weight:700}
-.card .price b{font-family:Montserrat,sans-serif;font-weight:500;font-size:22px;color:var(--gold);margin:0 2px}
 /* numbers */
 .nums{background:var(--navy);color:#fff}
 .nums .lead{color:#e3e8f1}
@@ -172,6 +158,21 @@ nav a:hover{color:var(--ink)}
 .msg .who b{display:block;font-family:"Zen Kaku Gothic New";font-size:24px;color:var(--ink);margin:6px 0 12px}
 .msg .body p+p{margin-top:1.1em}
 @media(max-width:760px){.msg{grid-template-columns:minmax(0,1fr)}}
+/* column */
+.col{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:28px}
+.col p{color:var(--sub);font-size:16px}
+.col ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px;font-size:16px}
+.col li{padding-left:22px;position:relative}
+.col li::before{content:"";position:absolute;left:2px;top:.95em;width:10px;height:1px;background:var(--gold)}
+.col .btn{background:var(--navy);color:#fff;border-color:var(--navy)}
+.col .btn:hover{background:transparent;color:var(--navy)}
+:root[data-theme=dark] .col .btn{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .col .btn{background:var(--gold);border-color:var(--gold);color:var(--navy)}}
+.arts{margin-top:32px;border-top:1px solid var(--line)}
+.art{display:block;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:700;font-size:17px;line-height:1.6}
+.art span{display:block;font-family:Montserrat,sans-serif;font-weight:500;font-size:13px;color:var(--gold);letter-spacing:.12em;margin-bottom:4px}
+.art:hover{color:var(--accent)}
+@media(max-width:760px){.col{grid-template-columns:minmax(0,1fr)}}
 /* company */
 table{border-collapse:collapse;width:100%;margin-top:32px;font-size:16px}
 th,td{text-align:left;vertical-align:top;padding:18px 12px;border-bottom:1px solid var(--line)}
@@ -234,8 +235,8 @@ footer a{text-decoration:none}
       <a href="#record">実績</a>
       <a href="#reason">選ばれる理由</a>
       <a href="#flow">ご相談の流れ</a>
+      <a href="#column">コラム</a>
       <a href="#company">会社概要</a>
-      <a href="/shindan/">無料インバウンド診断</a>
     </nav>
     <a class="cta-s" href="#contact">無料相談</a>
   </div>
@@ -312,20 +313,6 @@ footer a{text-decoration:none}
   </div>
 </section>
 
-<section class="band diag" id="shindan">
-  <div class="wrap">
-    <div>
-      <span class="k">宿泊施設・飲食店・観光施設向け</span>
-      <h2>無料インバウンド診断</h2>
-      <p>10の質問に答えるだけで、外国人のお客様から見たお店の見つけやすさを100点満点で診断します。約2分、登録は不要です。お店の名前を送っていただければ、Googleマップや予約サイトをHeroFundが調べる詳細診断も無料で受けられます。</p>
-    </div>
-    <div class="acts">
-      <a class="btn" href="/shindan/">診断を始める</a>
-      <a class="s" href="/shindan/sample/">詳細診断の結果サンプルを見る →</a>
-    </div>
-  </div>
-</section>
-
 <section class="band nums" id="record">
   <div class="wrap">
     <h2>自社で外国人を受け入れてきた実績があります</h2>
@@ -358,8 +345,6 @@ footer a{text-decoration:none}
           <li>外国人旅行者向け体験ツアーの企画・造成・販売</li>
           <li>海外向けネット販売（越境EC）の英語対応</li>
         </ul>
-        <p class="price">月額<b>3万円</b>から（税別）</p>
-        <a class="more" href="/shindan/">まずは無料インバウンド診断を受ける →</a>
       </article>
 
       <article class="card">
@@ -454,6 +439,27 @@ footer a{text-decoration:none}
   </div>
 </section>
 
+<section class="band" id="column" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>コラム</h2>
+    <div class="col">
+      <div>
+        <p>代表の黒瀬が、noteで実務の記事を書いています。毎週火曜日に公開しています。</p>
+        <ul>
+          <li>予約サイトに宿を載せる前の準備</li>
+          <li>ワーキングホリデーで来日した人の受入</li>
+          <li>海外の学生と一緒に進めるプロジェクト</li>
+          <li>民泊の運営で実際にあったこと</li>
+        </ul>
+      </div>
+      <div><a class="btn" href="https://note.com/chkr" target="_blank" rel="noopener">noteで記事を読む</a></div>
+    </div>
+    <div class="arts">
+      <a class="art" href="https://note.com/chkr/n/n28b098b4a16f" target="_blank" rel="noopener"><span>2026.11.29</span>平泉の民泊に35の国・地域からゲストが来て分かった、外国人のお客様が宿泊施設・お店を選ぶときに見ていること</a>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="company" style="background:var(--pale)">
   <div class="wrap">
     <h2>会社概要</h2>
@@ -523,7 +529,7 @@ f.addEventListener('submit',async e=>{
   const areas=fd.getAll('相談分野');fd.delete('相談分野');fd.append('相談分野',areas.join('、')||'未選択');
   b.disabled=true;m.textContent='送信しています…';
   try{
-    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json; charset=utf-8',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(fd))});
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:fd});
     const j=await res.json();
     if(j.success){f.reset();m.textContent='送信しました。内容を確認のうえ、メールでご連絡します。'}
     else throw 0;

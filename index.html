@@ -36,8 +36,8 @@
     "addressCountry": "JP"
   },
   "areaServed": "JP",
-  "description": "岩手県平泉町を拠点に、地方企業のインバウンド集客支援、外国人材の活用・ワーキングホリデー受入支援、民泊・宿泊施設の運営、海外学生向けラーニングプログラムを行う会社です。",
-  "knowsAbout": ["インバウンド集客", "外国人材の採用・定着", "ワーキングホリデー受入", "民泊運営", "海外学生の受入プログラム"],
+  "description": "岩手県平泉町を拠点に、地方企業のインバウンド集客支援、外国人材の活用・ワーキングホリデー受入支援、民泊・宿泊施設の運営、海外学生向けラーニングプログラム、広報・マーケティング支援を行う会社です。",
+  "knowsAbout": ["インバウンド集客", "外国人材の採用・定着", "ワーキングホリデー受入", "民泊運営", "海外学生の受入プログラム", "広報・マーケティング支援"],
   "sameAs": ["https://hiraizumi-program.herofund.app/", "https://note.com/chkr"]
 }
 </script>
@@ -145,6 +145,7 @@ nav a:hover{color:var(--ink)}
 .card li{padding-left:22px;position:relative}
 .card li::before{content:"";position:absolute;left:2px;top:.95em;width:10px;height:1px;background:var(--gold)}
 .card .more{margin-top:auto;padding-top:8px;font-weight:700;color:var(--accent);text-decoration:none;font-size:15px}
+.card.wide{grid-column:1/-1}
 @media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}}
 /* reasons */
 .reasons{background:var(--pale)}
@@ -359,7 +360,7 @@ footer a{text-decoration:none}
 <section class="band" id="service">
   <div class="wrap">
     <h2>事業内容</h2>
-    <p class="lead">外国人に関わるご相談を、4つの事業でお受けしています。どの窓口から相談いただいても、必要に応じて他の事業と組み合わせてご提案します。</p>
+    <p class="lead">外国人に関わるご相談と、広報のご相談を、5つの事業でお受けしています。どの窓口から相談いただいても、必要に応じて他の事業と組み合わせてご提案します。</p>
     <div class="svc">
 
       <article class="card">
@@ -418,6 +419,18 @@ footer a{text-decoration:none}
           <li>学生の受入先・課題を出していただける企業を募集しています</li>
         </ul>
         <a class="more" href="https://hiraizumi-program.herofund.app/" target="_blank" rel="noopener">海外向けプログラムサイト（英語）を見る →</a>
+      </article>
+
+      <article class="card wide">
+        <svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M6 19v10h8l20 10V9L14 19z"/><path d="M14 19v10M16 30l3 11h6l-3-8M39 19c3 3 3 7 0 10"/></svg>
+        <span class="no">05</span>
+        <h3>広報・マーケティング支援</h3>
+        <p class="for">地域の企業、宿泊施設・観光施設、自治体向け</p>
+        <ul>
+          <li>広報・マーケティングの戦略づくり（誰に、何を、どこで伝えるかを決める）</li>
+          <li>SNSの運用</li>
+        </ul>
+        <p>自社の海外学生向けプログラムの広報も、自分たちで行っています。</p>
       </article>
 
     </div>
@@ -499,7 +512,7 @@ footer a{text-decoration:none}
       <tr><th>設立</th><td>2025年5月7日</td></tr>
       <tr><th>代表取締役</th><td>黒瀬 千尋</td></tr>
       <tr><th>所在地</th><td>〒029-4102 岩手県西磐井郡平泉町平泉字鈴沢61番地 鈴沢スタートアップオフィス</td></tr>
-      <tr><th>事業内容</th><td>インバウンド集客支援／外国人材の活用・ワーキングホリデー受入支援／民泊・宿泊施設の運営／海外学生向けラーニングプログラムの企画・運営／外国人社員向け日本語研修</td></tr>
+      <tr><th>事業内容</th><td>インバウンド集客支援／外国人材の活用・ワーキングホリデー受入支援／民泊・宿泊施設の運営／海外学生向けラーニングプログラムの企画・運営／広報・マーケティング支援／外国人社員向け日本語研修</td></tr>
       <tr><th>登録・許可</th><td>住宅宿泊管理業者 国土交通大臣(01)第F05643号<br>自家用自動車有償貸渡（レンタカー）岩運輸第228号</td></tr>
     </table>
   </div>
@@ -508,7 +521,7 @@ footer a{text-decoration:none}
 <section class="band contact" id="contact">
   <div class="wrap">
     <h2>まずは無料でご相談ください</h2>
-    <p>外国人のお客様、外国人スタッフ、民泊、海外学生の受入。どの内容でも、どこから手をつければよいか一緒に整理します。</p>
+    <p>外国人のお客様、外国人スタッフ、民泊、海外学生の受入、広報やSNS。どの内容でも、どこから手をつければよいか一緒に整理します。</p>
     <form id="cform" class="form" novalidate>
       <input type="hidden" name="access_key" value="36d16efe-52ea-4bcd-b981-984d88fc83c8">
       <input type="hidden" name="subject" value="【HeroFundサイト】無料相談のお申し込み">
@@ -529,6 +542,7 @@ footer a{text-decoration:none}
           <label class="ck"><input type="checkbox" name="相談分野" value="外国人材の活用・ワーキングホリデー受入">外国人材の活用・ワーホリ受入</label>
           <label class="ck"><input type="checkbox" name="相談分野" value="民泊・宿泊施設の運営">民泊・宿泊施設の運営</label>
           <label class="ck"><input type="checkbox" name="相談分野" value="海外学生の受入・ラーニングプログラム">海外学生の受入・プログラム</label>
+          <label class="ck"><input type="checkbox" name="相談分野" value="広報・SNS運用の支援">広報・SNS運用の支援</label>
           <label class="ck"><input type="checkbox" name="相談分野" value="その他">その他</label>
         </div>
       </fieldset>
